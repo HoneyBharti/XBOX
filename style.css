@@ -524,23 +524,36 @@ footer li:hover{
     color: #000;
 }
 
-@media (max-width:480px){
-    body{ 
-        width: 100%;
-        min-height: 100vh;
-    }
-  .nav{
-     width: 100%;
-  }
 
-  .nav .left-nav{
+
+@media(max-width:480px){
+
+    body{
+        height: 100%;
+        width: 100%;
+    }
+
+    main{
+         height: 100%;
+        width: 100%;
+    }
+
+    .nav{
+        width: 100%;
+    }
+      .nav .left-nav{
+        width: 60%;
+        justify-content: start;
+        gap: 10px;
+       
         ul , .line{
             display: none;
         }
       
     }
 
-  .nav .right-nav{
+      .nav .right-nav{
+        width: 40%;
     ul{
         li:nth-child(1){
             display: none;
@@ -548,15 +561,40 @@ footer li:hover{
     }
   }
 
-.nav .remove{
+  .nav .remove{
     display: block;
     font-size: 30px;
+    position: relative;
+    right: 50px;
 }
- 
+
+.nav img{
+    position: relative;
+    right: 20px;
+}
+
+.games{
+    height: 100%;
+    width: 100%;
+
+    gap: 2px !important;
+}
+
+.game-pass{
+
+    width: 80px !important;
+}
+
+.game-pass h2{
+    font-size: 10px !important;
+}
+
    .middle{
+height: 100%;
+width: 100% !important;
     display: grid !important;
     grid-template-rows: 2fr 1fr 2fr 1fr 1fr 1fr !important;
-grid-template-columns: 1fr !important;
+grid-template-columns: 100% !important;
 
   }
     
@@ -565,33 +603,27 @@ grid-template-columns: 1fr !important;
         grid-column: auto !important;
     }
 
-    .middleres{
+     .middleres{
     display: grid !important;
     grid-template-rows: 1fr 1fr 1fr 2fr 2fr 1fr !important;
-grid-template-columns: 1fr !important;
+grid-template-columns: 100% !important;
 
   }
+
     .box-2{
            grid-row: auto !important;
         grid-column: auto !important;
     }
 
-    .middle-2{
-       height: 500px !important;
-       width: 650px !important;
-       background-size: cover !important;
-        
-    }
-
-    footer{
+        footer{
         height: 100%;
-        width: 680px;
+        width: 100%;
         align-items: start;
        flex-direction: column;
     }
    .lastfoot {
     height: 100%;
-    width: 680px;
+    width: 100%;
     flex-direction: column;
     gap: 60px;
     align-items: start;
@@ -602,36 +634,24 @@ grid-template-columns: 1fr !important;
     gap: 60px;
 padding-left: 70px;
   flex-wrap: wrap;
-   }
 
-   .games{
-padding-left: 70px;
    }
-
-   .swiper{
-    height: 800px !important;
-    width: 680px !important;
+    .swiper{
+    height: auto !important;
+    width: 100% !important;
 
     swiper-slide img{
         height: 100% !important;
         width: 100% !important;
-            object-fit: fill !important;     
+            object-fit: fill !important;  
+            
     }
    }
 
-   .nav{
-    width: 680px;
+   #firstslide {
+object-fit: cover !important;
    }
 
-   .nav .left-nav img{
-    height: 60%;
-   }
-
-   .nav .left-nav{
-    width: 60%;
-   }
-
-   .nav .right-nav{
-    width: 40%;  
-   }
 }
+
+
